@@ -1,12 +1,24 @@
 {
   "name": "chronicle-api",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "devDependencies": {
-    "@types/bun": "latest"
+  "version": "1.0.0",
+  "description": "CMS API for custom frontends",
+  "main": "dist/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "peerDependencies": {
-    "typescript": "^5"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/syedumaircodes/chronicle-api.git"
+  },
+  "keywords": [],
+  "author": "Syed Umair Ali",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/syedumaircodes/chronicle-api/issues"
+  },
+  "homepage": "https://github.com/syedumaircodes/chronicle-api#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
   }
 }
