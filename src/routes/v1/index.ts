@@ -7,7 +7,7 @@ router.get("/", (req, res) => {
     message: "Welcome to the Chronicle API",
     status: "ok",
     version: "v1.0.0",
-    docs: "chronicleapi.vercel.app",
+    docs: "chronicle-api.vercel.app",
     timestamp: new Date().toISOString(),
   });
 });
