@@ -3,7 +3,9 @@ import express from "express";
 import cors from "cors";
 import config from "@/config";
 import type { CorsOptions } from "cors";
-
+import cookieParser from "cookie-parser";
+import compression from "compression";
+import helmet from "helmet";
 // Core functionality
 const app = express();
 
@@ -26,6 +28,12 @@ const corsOptions: CorsOptions = {
 };
 app.use(cors(corsOptions));
 
+// JSON Parsing
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+app.use(cookieParser());
+app.use(compression({ threshold: 1024 })); // we only compress files larger than 1KB
+app.use(helmet()); // using helmet for setting HTTP Headers
 // Routes
 app.get("/", (req, res) => {
   res.json({ message: "Hello World" });
